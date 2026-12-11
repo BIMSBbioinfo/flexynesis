@@ -1686,7 +1686,7 @@ def main():
                 "variable:",
                 model.surv_time_var,
             )
-            metrics_baseline_survival = evaluate_baseline_survival_performance(
+            metrics_baseline_survival, _ = evaluate_baseline_survival_performance(
                 train,
                 test,
                 model.surv_time_var,
